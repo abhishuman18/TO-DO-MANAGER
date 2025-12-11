@@ -185,3 +185,7 @@ This project is open-source and you may modify and distribute it as needed.
 Built using Python + Tkinter
 
 Calendar UI powered by tkcalendar
+
+Developer: Abhishuman Roy (abhishuman18)
+
+
